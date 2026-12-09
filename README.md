@@ -36,18 +36,9 @@ Paleontology is a small, resource-intensive field. If only wealthier nations can
 ### Limitations
 
 - Modern national borders are an arbitrary way to divide ancient ecosystems. A finer study would split by time period and paleo-geography.
-- Today's GDP is used as a proxy for historical research funding.
+- Today's GDP is used as a proxy for historical research funding. Future work may include other factors such as Transparency International's [Corruption Perception Index](https://www.transparency.org/en/cpi/2025).
 - Genus is used as the unit of "species".
 - Results depend on the PBDB contents at the time of download.
-
-## Repository Contents
-
-```
-.
-├── Semester Project.qmd        # Source document (analysis + narrative)
-├── Semester Project_files/     # Supporting files (e.g. weisw.png map image)
-└── README.md
-```
 
 ## Requirements
 
@@ -71,10 +62,6 @@ quarto render "Semester Project.qmd"
 This produces a self-contained HTML file (`embed-resources: true`) with code folding enabled. Alternatively, open the `.qmd` in RStudio and click **Render**.
 
 > Note: The PBDB query uses `limit = "all"` and may take a while to download.
-
-## Author
-
-*Add your name, course, and date here.*
 
 ## Acknowledgments
 
